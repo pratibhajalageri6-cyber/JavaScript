@@ -12,3 +12,5 @@ let {toys,toys1}=Object
 console.log(toys);
 console.log(toys1);
 
+
+
